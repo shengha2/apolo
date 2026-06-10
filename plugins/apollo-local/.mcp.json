@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apollo-local": {
+      "command": "node",
+      "args": [
+        "./scripts/apollo_mcp_server.mjs"
+      ],
+      "cwd": ".",
+      "env": {
+        "APOLLO_API_KEY": "${APOLLO_API_KEY}",
+        "APOLLO_API_BASE_URL": "${APOLLO_API_BASE_URL}",
+        "APOLLO_AUTH_HEADER": "${APOLLO_AUTH_HEADER}"
+      }
+    }
+  }
+}

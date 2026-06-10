@@ -1,0 +1,27 @@
+{
+  "name": "apollo-local",
+  "version": "0.1.0",
+  "description": "Local Apollo MCP connector using an Apollo API key",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apollo Local",
+    "shortDescription": "Prospecting, enrichment, contacts, accounts, and sequences through a local MCP server.",
+    "longDescription": "Apollo Local exposes a local MCP server that calls Apollo's REST API with APOLLO_API_KEY. It mirrors the hosted Apollo connector's main prospecting, enrichment, CRM, sequence, and safety workflows without storing credentials in plugin files.",
+    "developerName": "Local developer",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Read",
+      "Write",
+      "External API"
+    ],
+    "defaultPrompt": [
+      "Find verified prospects in Apollo.",
+      "Enrich these Apollo people.",
+      "Create an Apollo outreach sequence."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
